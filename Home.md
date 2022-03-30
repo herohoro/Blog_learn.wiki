@@ -2,6 +2,8 @@
 
 ### Nextjsテンプレ👉レイアウト再現
 
+解説記事：[ノーマルなcreate-next-appから本家のレイアウトを再現_Blog learn](https://herohoro.com/blog/blog-learn-layout_start)
+
 | No. | branch | description | リンク | PR |
 | --- | --- | --- | --- | --- |
 | 01 | 035iff | pageNation | https://github.com/herohoro/Blog_learn/pull/3 | #3 |
