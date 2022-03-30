@@ -16,4 +16,4 @@
 ### 【予定】　取り込んだデータをlibで調整👉propsで活用
 
 ---
-詳細は[herohoroブログ_blog learnタグ](url)より
+詳細は[herohoroブログ_blog learnタグ](https://herohoro.com/blog/tag/Blog%20learn)より
