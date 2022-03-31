@@ -7,7 +7,7 @@
 | No. | branch | description | リンク | PR |
 | --- | --- | --- | --- | --- |
 | 01 | 035iff | pageNation | https://github.com/herohoro/Blog_learn/pull/3 | #3 |
-| 02 | p3b04x | easy-notion仕様にディレクトリ分け_次のPRで完成してる | https://github.com/herohoro/Blog_learn/pull/2 | #2 |
+| 02 | p3b04x | easy-notion仕様にディレクトリ分け_ここでは途中/次のPRで完成してる | https://github.com/herohoro/Blog_learn/pull/2 | #2 |
 | 03 | nods6y | typescript化 | https://github.com/herohoro/Blog_learn/pull/4 | #4 |
 | 04 | xkt4in | contentを色分け_CSSで再現 | https://github.com/herohoro/Blog_learn/pull/6 | #6 |
 | 05 | e9r66s | 全レイアウトの色分け+easy-notion仕様の見た目 | https://github.com/herohoro/Blog_learn/pull/7 | #7 |
