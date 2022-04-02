@@ -15,6 +15,17 @@
 
 ### 【予定】　NotionAPIを使ってデータを取り込む
 
+...格闘中Σ(ﾟДﾟ)
+
+| No. | branchName | description | リンク | PR |
+| --- | --- | --- | --- | --- |
+| 07 | rseo19 | API routing _入力フォーム | https://github.com/herohoro/Blog_learn/pull/9 | #9 |
+| 08 | rw064k | Data fetching _収納したディレクトリからテキストデータを表示 | https://github.com/herohoro/Blog_learn/pull/10 | #10 |
+| 08 |  | NotionAPIを確認 |  |  |
+| 09 |  | APIからNotionDBのテキスト読み込む |  |  |
+| 10 |  | APIからblog用NotionDB列プロパティを読み込む |  |  |
+| 11 |  | 初期化scriptを実装 |  |  |
+
 ### 【予定】　取り込んだデータをlibで調整👉propsで活用
 
 ---
