@@ -23,9 +23,11 @@
 | 08 | rw064k | Data fetching _収納したディレクトリからテキストデータを表示_lib | https://github.com/herohoro/Blog_learn/pull/10 | #10 |
 | 08 | 9cp6j7 | NotionAPIからDBのタイトル・テキスト・日付列を表示させる_他_lib/環境変数module/getStaticProps/props | https://github.com/herohoro/Blog_learn/pull/11 | #11 |
 | 09 |  | APIからblog用NotionDB列プロパティを全て読み込む |  |  |
-| 10 |  | slugを使って画面遷移_getStaticPath |  |  |
+| 10 |  | slugを使って画面遷移 |  |  |
 | 11 |  | NotionAPIからDB配下のpage内テキストを表示させる |  |  |
 | 12 |  | 初期化scriptを実装 |  |  |
+| 13 |  | [tag].tsxを紐解く_getStaticPath |  |  |
+| 14 |  | [date].tsxを研究 |  |  |
 
 
 
