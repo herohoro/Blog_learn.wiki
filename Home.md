@@ -17,7 +17,7 @@
 
 ...格闘中Σ(ﾟДﾟ)
 
-| No. | branchName | description | リンク | PR |
+| No. | branch | description | リンク | PR |
 | --- | --- | --- | --- | --- |
 | 07 | rseo19 | API routing _入力フォーム | https://github.com/herohoro/Blog_learn/pull/9 | #9 |
 | 08 | rw064k | Data fetching _収納したディレクトリからテキストデータを表示_lib | https://github.com/herohoro/Blog_learn/pull/10 | #10 |
