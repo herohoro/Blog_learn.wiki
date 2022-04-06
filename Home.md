@@ -21,12 +21,11 @@
 | --- | --- | --- | --- | --- |
 | 07 | rseo19 | API routing _入力フォーム | https://github.com/herohoro/Blog_learn/pull/9 | #9 |
 | 08 | rw064k | Data fetching _収納したディレクトリからテキストデータを表示 | https://github.com/herohoro/Blog_learn/pull/10 | #10 |
-| 08 |  | NotionAPIを確認 |  |  |
-| 09 |  | APIからNotionDBのテキスト読み込む |  |  |
-| 10 |  | APIからblog用NotionDB列プロパティを読み込む |  |  |
-| 11 |  | 初期化scriptを実装 |  |  |
+| 08 | 9cp6j7 | NotionAPIからDBのタイトル・テキスト・日付列を表示させる_他_lib/環境変数module/getStaticProps/props | https://github.com/herohoro/Blog_learn/pull/11 | #11 |
+| 09 |  | APIからblog用NotionDB列プロパティを全て読み込む |  |  |
+| 10 |  | 初期化scriptを実装 |  |  |
 
-### 【予定】　取り込んだデータをlibで調整👉propsで活用
+
 
 ---
 詳細は[herohoroブログ_blog learnタグ](https://herohoro.com/blog/tag/Blog%20learn)より
