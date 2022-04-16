@@ -15,7 +15,10 @@
 
 ### 【予定】　NotionAPIを使ってデータを取り込む
 
-...格闘中Σ(ﾟДﾟ)
+...格闘中Σ(ﾟДﾟ)  
+
+解説記事：
+- [APIのreq/resがいまいち分からないから作って遊んで浸透させることにした_Blog learn02](https://herohoro.com/blog/blog-learn_api-reqres-data-fetching)
 
 | No. | branch | description | リンク | PR |
 | --- | --- | --- | --- | --- |
