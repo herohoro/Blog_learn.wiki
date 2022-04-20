@@ -19,6 +19,7 @@
 
 解説記事：
 - [APIのreq/resがいまいち分からないから作って遊んで浸透させることにした_Blog learn02](https://herohoro.com/blog/blog-learn_api-reqres-data-fetching)
+- [Notion APIの公式リファレンスを徹底的に根拠付けしながらブログにtitle,text,dateを一覧にして表示させる方法_Blog learn03](https://herohoro.com/blog/blog-learn_notion-api-read)
 
 | No. | branch | description | リンク | PR |
 | --- | --- | --- | --- | --- |
