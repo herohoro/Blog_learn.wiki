@@ -26,11 +26,11 @@
 | 07 | rseo19 | API routing _入力フォーム | https://github.com/herohoro/Blog_learn/pull/9 | #9 |
 | 08 | rw064k | Data fetching _収納したディレクトリからテキストデータを表示_lib | https://github.com/herohoro/Blog_learn/pull/10 | #10 |
 | 08 | 9cp6j7 | NotionAPIからDBのタイトル・テキスト・日付列を表示させる_他_lib/環境変数module/getStaticProps/props | https://github.com/herohoro/Blog_learn/pull/11 | #11 |
-| 09 |  | slugを使って画面遷移_getStaticPath |  |  |
-| 10 |  | NotionAPIからDB配下のpage内テキストを表示させる |  |  |
-| 11 |  | 初期化scriptを実装 |  |  |
-| 12 |  | [tag].tsxを紐解く |  |  |
-| 13 |  | [date].tsxを研究 |  |  |
+| 09 | oek04h | slugを使って画面遷移_getStaticPath | https://github.com/herohoro/Blog_learn/pull/12 | #12 |
+| 10 |  | NotionDBのpage内テキストを表示させる |  |  |
+| 11 |  | OgImage列の画像をサムネとして記事一覧に表示させる |  |  |
+| 12 |  |  |  |  |
+| 13 |  |  |  |  |
 
 
 
