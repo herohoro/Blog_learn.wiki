@@ -20,6 +20,7 @@
 解説記事：
 - [APIのreq/resがいまいち分からないから作って遊んで浸透させることにした_Blog learn02](https://herohoro.com/blog/blog-learn_api-reqres-data-fetching)
 - [Notion APIの公式リファレンスを徹底的に根拠付けしながらブログにtitle,text,dateを一覧にして表示させる方法_Blog learn03](https://herohoro.com/blog/blog-learn_notion-api-read)
+- [NotionAPIで取得したslugの値で記事リンクを作成する | getStaticPathとDynamic routesが便利だ_Blog learn04](https://herohoro.com/blog/blog-learn_slug_native-link)
 
 | No. | branch | description | リンク | PR |
 | --- | --- | --- | --- | --- |
