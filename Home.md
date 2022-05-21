@@ -13,9 +13,7 @@
 | 05 | e9r66s | 全レイアウトの色分け+easy-notion仕様の見た目 | https://github.com/herohoro/Blog_learn/pull/7 | #7 |
 | 06 | e8mfr5 | component化 footerとheader | https://github.com/herohoro/Blog_learn/pull/8 | #8 |
 
-### 【予定】　NotionAPIを使ってデータを取り込む
-
-...格闘中Σ(ﾟДﾟ)  
+### NotionAPIを使ってデータを取り込む・表示する
 
 解説記事：
 - [APIのreq/resがいまいち分からないから作って遊んで浸透させることにした_Blog learn02](https://herohoro.com/blog/blog-learn_api-reqres-data-fetching)
