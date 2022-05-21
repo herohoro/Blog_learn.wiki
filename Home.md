@@ -28,10 +28,10 @@
 | 08 | rw064k | Data fetching _収納したディレクトリからテキストデータを表示_lib | https://github.com/herohoro/Blog_learn/pull/10 | #10 |
 | 08 | 9cp6j7 | NotionAPIからDBのタイトル・テキスト・日付列を表示させる_他_lib/環境変数module/getStaticProps/props | https://github.com/herohoro/Blog_learn/pull/11 | #11 |
 | 09 | oek04h | slugを使って画面遷移_getStaticPath | https://github.com/herohoro/Blog_learn/pull/12 | #12 |
-| 10 |  | NotionDBのpage内テキストを表示させる |  |  |
-| 11 |  | OgImage列の画像をサムネとして記事一覧に表示させる |  |  |
-| 12 |  |  |  |  |
-| 13 |  |  |  |  |
+| 10 | oek04h | 修正_画面遷移のエラーを解消 | https://github.com/herohoro/Blog_learn/pull/13 | #13 |
+| 11 | zz22j8 | DB列のタイトル・日付を記事ページに表示させる | https://github.com/herohoro/Blog_learn/pull/1５ | #1５ |
+| 12 |  | NotionDBのpage内テキストを表示させる | https://github.com/herohoro/Blog_learn/pull/1６ | #1６ |
+| 13 | 【未定】 | OgImage列の画像をサムネとして記事一覧に表示させる |  |  |
 
 
 
