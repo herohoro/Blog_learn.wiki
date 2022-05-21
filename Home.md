@@ -21,6 +21,8 @@
 - [APIのreq/resがいまいち分からないから作って遊んで浸透させることにした_Blog learn02](https://herohoro.com/blog/blog-learn_api-reqres-data-fetching)
 - [Notion APIの公式リファレンスを徹底的に根拠付けしながらブログにtitle,text,dateを一覧にして表示させる方法_Blog learn03](https://herohoro.com/blog/blog-learn_notion-api-read)
 - [NotionAPIで取得したslugの値で記事リンクを作成する | getStaticPathとDynamic routesが便利だ_Blog learn04](https://herohoro.com/blog/blog-learn_slug_native-link)
+- [記事ページにDBの情報を表示させる | useEffect・enableLink_Blog learn05](https://herohoro.com/blog/blog-learn_slug-useeffect)
+- [DBに収納されたPage内に記入したテキストをブログに表示させる~block & Block の闇~| Blog learn06](https://herohoro.com/blog/blog-learn_page-content_paragraph)
 
 | No. | branch | description | リンク | PR |
 | --- | --- | --- | --- | --- |
