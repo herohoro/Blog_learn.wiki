@@ -33,7 +33,7 @@
 | 10 | oek04h | 修正_画面遷移のエラーを解消 | https://github.com/herohoro/Blog_learn/pull/13 | #13 |
 | 11 | zz22j8 | DB列のタイトル・日付を記事ページに表示させる | https://github.com/herohoro/Blog_learn/pull/1５ | #15 |
 | 12 |  | NotionDBのpage内テキストを表示させる | https://github.com/herohoro/Blog_learn/pull/1６ | #16 |
-| 13 | 【未定】 | OgImage列の画像をサムネとして記事一覧に表示させる |  |  |
+| 13 |【未定】| OgImage列の画像をサムネとして記事一覧に表示させる |  |  |
 
 
 
